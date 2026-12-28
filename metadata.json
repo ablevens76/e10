@@ -1,5 +1,0 @@
-{
-  "name": "E10 Compression Suite",
-  "description": "A high-fidelity simulation and benchmark dashboard for the E10 Palindromic Compression Engine, featuring real-time pattern analysis, Manacher's algorithm visualization, and development roadmap tracking.",
-  "requestFramePermissions": []
-}
